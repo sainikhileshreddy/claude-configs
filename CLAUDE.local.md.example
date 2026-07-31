@@ -1,0 +1,11 @@
+# Local overrides (gitignored)
+
+Copy to CLAUDE.local.md and add anything machine-specific or personal that should not be shared with the team.
+
+Examples:
+
+- Extra paths Claude may need (`additionalDirectories` is better in settings.local.json)
+- Personal note about preferred model or effort for this repo
+- Temporary experiment rules
+
+This file is loaded after the main CLAUDE.md. Keep it short.

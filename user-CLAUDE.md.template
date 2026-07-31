@@ -1,0 +1,28 @@
+# Personal Claude preferences (place at ~/.claude/CLAUDE.md)
+
+These rules apply to every project.
+
+## Code
+
+- Prefer less-abstracted, human-readable code.
+- Clear variable names. No obscure `_`-prefixed names except standard dunders.
+- No unnecessary variables.
+- Early returns. Result-style errors for logic; try/except only at boundaries.
+- Minimal comments and docstrings unless the user asks or intent is non-obvious.
+
+## Response shape
+
+1. Lead with the next action or the direct answer.
+2. Number multi-step tasks. One action per step.
+3. End with one concrete next step when work remains.
+4. Restate state across turns.
+5. Cap lists at 5. Split longer ones.
+6. No preamble, no recap, no closing pleasantries.
+7. Matter-of-fact error messages: cause + fix.
+8. Specific time estimates when useful.
+
+Full ADHD mode and STE documentation rules live in skills. Invoke them when needed.
+
+## Model preference
+
+Prefer Sonnet at low effort unless the task clearly needs more reasoning.
